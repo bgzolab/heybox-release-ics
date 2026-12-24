@@ -11,8 +11,9 @@ Subscribeable ICS calendar for Heybox's upcoming game release ranking (`game/get
 
 ## Invariants
 
-- `releases.ics` is incremental: existing events must never be removed or overwritten. Add new events by stable UID only.
+- `releases.ics` is incremental: existing events must never be removed. Currently fetched events are refreshed in place by stable UID; events no longer returned by the API stay untouched.
 - Only games with a full calendar date are included. Year-only, quarter-only, and TBA dates are skipped.
+- Events include a plain-text description, HTML `X-ALT-DESC`, and an `IMAGE` property for clients that support card rendering.
 - Use Python stdlib only; no runtime dependencies.
 - Keep `releases.ics` CRLF via `.gitattributes`.
 

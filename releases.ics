@@ -9,309 +9,508 @@ REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
 UID:heybox-4986590@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:CAPITALIUM 资本纪元
-DESCRIPTION:Release date: 2026年12月24日\nhttps://store.steampowered.com
- /app/4986590
+DESCRIPTION:发售日期：2026年12月24日\nSteam：https://store.steampo
+ wered.com/app/4986590\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4986590/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>CAPITALIUM 资本纪元</h3><img src="http
+ s://media.st.dl.eccdnx.com/steam/apps/4986590/capsule_616x353.jpg" width=
+ "320" /><p><b>发售日期：</b>2026年12月24日</p><p><a href="https:/
+ /store.steampowered.com/app/4986590">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4986590/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4986590
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-5521270@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:LingoCrew
-DESCRIPTION:Release date: 2026年12月24日\nhttps://store.steampowered.com
- /app/5521270
+DESCRIPTION:发售日期：2026年12月24日\nSteam：https://store.steampo
+ wered.com/app/5521270\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5521270/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>LingoCrew</h3><img src="https://media.st.d
+ l.eccdnx.com/steam/apps/5521270/capsule_616x353.jpg" width="320" /><p><b>
+ 发售日期：</b>2026年12月24日</p><p><a href="https://store.steampo
+ wered.com/app/5521270">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5521270/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/5521270
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4172060@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:DRAMAtical Murder re:code NITRO ARCHIVE
-DESCRIPTION:Release date: 2026年12月25日\nhttps://store.steampowered.com
- /app/4172060
+DESCRIPTION:发售日期：2026年12月25日\nSteam：https://store.steampo
+ wered.com/app/4172060\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4172060/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>DRAMAtical Murder re:code NITRO ARCHIVE</h
+ 3><img src="https://media.st.dl.eccdnx.com/steam/apps/4172060/capsule_616
+ x353.jpg" width="320" /><p><b>发售日期：</b>2026年12月25日</p><p>
+ <a href="https://store.steampowered.com/app/4172060">Steam 商店页面</
+ a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4172060/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4172060
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3868160@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:下凡
-DESCRIPTION:Release date: 2026年12月25日\nhttps://store.steampowered.com
- /app/3868160
+DESCRIPTION:发售日期：2026年12月25日\nSteam：https://store.steampo
+ wered.com/app/3868160\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3868160/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>下凡</h3><img src="https://media.st.dl.e
+ ccdnx.com/steam/apps/3868160/capsule_616x353.jpg" width="320" /><p><b>发
+ 售日期：</b>2026年12月25日</p><p><a href="https://store.steampower
+ ed.com/app/3868160">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3868160/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3868160
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3764180@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:孤城
-DESCRIPTION:Release date: 2027年01月01日\nhttps://store.steampowered.com
- /app/3764180
+DESCRIPTION:发售日期：2027年01月01日\nSteam：https://store.steampo
+ wered.com/app/3764180\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3764180/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>孤城</h3><img src="https://media.st.dl.e
+ ccdnx.com/steam/apps/3764180/capsule_616x353.jpg" width="320" /><p><b>发
+ 售日期：</b>2027年01月01日</p><p><a href="https://store.steampower
+ ed.com/app/3764180">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3764180/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3764180
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3751230@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:超级枪弹辩驳２×２
-DESCRIPTION:Release date: 2027年01月13日\nhttps://store.steampowered.com
- /app/3751230
+DESCRIPTION:发售日期：2027年01月13日\nSteam：https://store.steampo
+ wered.com/app/3751230\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3751230/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>超级枪弹辩驳２×２</h3><img src="h
+ ttps://media.st.dl.eccdnx.com/steam/apps/3751230/capsule_616x353.jpg" wid
+ th="320" /><p><b>发售日期：</b>2027年01月13日</p><p><a href="http
+ s://store.steampowered.com/app/3751230">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3751230/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3751230
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-1637460@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:坦克狂途 TankRat
-DESCRIPTION:Release date: 2027年01月15日\nhttps://store.steampowered.com
- /app/1637460
+DESCRIPTION:发售日期：2027年01月15日\nSteam：https://store.steampo
+ wered.com/app/1637460\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /1637460/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>坦克狂途 TankRat</h3><img src="https:/
+ /media.st.dl.eccdnx.com/steam/apps/1637460/capsule_616x353.jpg" width="32
+ 0" /><p><b>发售日期：</b>2027年01月15日</p><p><a href="https://st
+ ore.steampowered.com/app/1637460">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/1637460/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/1637460
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4260840@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:异于天堂
-DESCRIPTION:Release date: 2027年01月15日\nhttps://store.steampowered.com
- /app/4260840
+DESCRIPTION:发售日期：2027年01月15日\nSteam：https://store.steampo
+ wered.com/app/4260840\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4260840/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>异于天堂</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/4260840/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月15日</p><p><a href="https://store.stea
+ mpowered.com/app/4260840">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4260840/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4260840
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-5072600@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:Family Time
-DESCRIPTION:Release date: 2027年01月21日\nhttps://store.steampowered.com
- /app/5072600
+DESCRIPTION:发售日期：2027年01月21日\nSteam：https://store.steampo
+ wered.com/app/5072600\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5072600/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Family Time</h3><img src="https://media.st
+ .dl.eccdnx.com/steam/apps/5072600/capsule_616x353.jpg" width="320" /><p><
+ b>发售日期：</b>2027年01月21日</p><p><a href="https://store.steam
+ powered.com/app/5072600">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5072600/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/5072600
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2155070@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Fate/EXTRA Record
-DESCRIPTION:Release date: 2027年01月28日\nhttps://store.steampowered.com
- /app/2155070
+DESCRIPTION:发售日期：2027年01月28日\nSteam：https://store.steampo
+ wered.com/app/2155070\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2155070/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Fate/EXTRA Record</h3><img src="https://me
+ dia.st.dl.eccdnx.com/steam/apps/2155070/capsule_616x353.jpg" width="320" 
+ /><p><b>发售日期：</b>2027年01月28日</p><p><a href="https://store
+ .steampowered.com/app/2155070">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2155070/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/2155070
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2590240@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:地铁2039 
-DESCRIPTION:Release date: 2027年02月05日\nhttps://store.steampowered.com
- /app/2590240
+DESCRIPTION:发售日期：2027年02月05日\nSteam：https://store.steampo
+ wered.com/app/2590240\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2590240/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>地铁2039 </h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/2590240/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年02月05日</p><p><a href="https://store.stea
+ mpowered.com/app/2590240">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2590240/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/2590240
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3558670@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:古墓丽影：亚特兰蒂斯遗迹
-DESCRIPTION:Release date: 2027年02月13日\nhttps://store.steampowered.com
- /app/3558670
+DESCRIPTION:发售日期：2027年02月13日\nSteam：https://store.steampo
+ wered.com/app/3558670\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3558670/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>古墓丽影：亚特兰蒂斯遗迹</h3><
+ img src="https://media.st.dl.eccdnx.com/steam/apps/3558670/capsule_616x35
+ 3.jpg" width="320" /><p><b>发售日期：</b>2027年02月13日</p><p><a 
+ href="https://store.steampowered.com/app/3558670">Steam 商店页面</a><
+ /p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3558670/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3558670
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3230960@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:EXODUS
-DESCRIPTION:Release date: 2027年04月08日\nhttps://store.steampowered.com
- /app/3230960
+DESCRIPTION:发售日期：2027年04月08日\nSteam：https://store.steampo
+ wered.com/app/3230960\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3230960/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>EXODUS</h3><img src="https://media.st.dl.e
+ ccdnx.com/steam/apps/3230960/capsule_616x353.jpg" width="320" /><p><b>发
+ 售日期：</b>2027年04月08日</p><p><a href="https://store.steampower
+ ed.com/app/3230960">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3230960/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3230960
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4266320@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270429
 SUMMARY:不义联盟™ 3
-DESCRIPTION:Release date: 2027年04月28日\nhttps://store.steampowered.com
- /app/4266320
+DESCRIPTION:发售日期：2027年04月28日\nSteam：https://store.steampo
+ wered.com/app/4266320\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4266320/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>不义联盟™ 3</h3><img src="https://me
+ dia.st.dl.eccdnx.com/steam/apps/4266320/capsule_616x353.jpg" width="320" 
+ /><p><b>发售日期：</b>2027年04月28日</p><p><a href="https://store
+ .steampowered.com/app/4266320">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4266320/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4266320
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2411680@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270529
 SUMMARY:喋血复仇2
-DESCRIPTION:Release date: 2027年05月28日\nhttps://store.steampowered.com
- /app/2411680
+DESCRIPTION:发售日期：2027年05月28日\nSteam：https://store.steampo
+ wered.com/app/2411680\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2411680/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>喋血复仇2</h3><img src="https://media.
+ st.dl.eccdnx.com/steam/apps/2411680/capsule_616x353.jpg" width="320" /><p
+ ><b>发售日期：</b>2027年05月28日</p><p><a href="https://store.ste
+ ampowered.com/app/2411680">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2411680/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/2411680
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4814120@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:ANANTA
-DESCRIPTION:Release date: Jan15\,2027\nhttps://store.steampowered.com/app/4
- 814120
+DESCRIPTION:发售日期：Jan15\,2027\nSteam：https://store.steampowered.
+ com/app/4814120\n图片：https://media.st.dl.eccdnx.com/steam/apps/48141
+ 20/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>ANANTA</h3><img src="https://media.st.dl.e
+ ccdnx.com/steam/apps/4814120/capsule_616x353.jpg" width="320" /><p><b>发
+ 售日期：</b>Jan15\,2027</p><p><a href="https://store.steampowered.com
+ /app/4814120">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4814120/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4814120
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-1376880@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Ultimate Hunting®
-DESCRIPTION:Release date: 2026年12月29日\nhttps://store.steampowered.com
- /app/1376880
+DESCRIPTION:发售日期：2026年12月29日\nSteam：https://store.steampo
+ wered.com/app/1376880\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /1376880/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Ultimate Hunting®</h3><img src="https://m
+ edia.st.dl.eccdnx.com/steam/apps/1376880/capsule_616x353.jpg" width="320"
+  /><p><b>发售日期：</b>2026年12月29日</p><p><a href="https://stor
+ e.steampowered.com/app/1376880">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/1376880/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/1376880
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4733370@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:越界恋人!!
-DESCRIPTION:Release date: 2026年12月31日\nhttps://store.steampowered.com
- /app/4733370
+DESCRIPTION:发售日期：2026年12月31日\nSteam：https://store.steampo
+ wered.com/app/4733370\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4733370/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>越界恋人!!</h3><img src="https://media
+ .st.dl.eccdnx.com/steam/apps/4733370/capsule_616x353.jpg" width="320" /><
+ p><b>发售日期：</b>2026年12月31日</p><p><a href="https://store.st
+ eampowered.com/app/4733370">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4733370/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4733370
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-1104400@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:我们的大学：求学生涯
-DESCRIPTION:Release date: 2026年12月31日\nhttps://store.steampowered.com
- /app/1104400
+DESCRIPTION:发售日期：2026年12月31日\nSteam：https://store.steampo
+ wered.com/app/1104400\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /1104400/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>我们的大学：求学生涯</h3><img sr
+ c="https://media.st.dl.eccdnx.com/steam/apps/1104400/capsule_616x353.jpg"
+  width="320" /><p><b>发售日期：</b>2026年12月31日</p><p><a href="
+ https://store.steampowered.com/app/1104400">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/1104400/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/1104400
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4362490@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:99 NIGHTS IN THE APOCALYPSE
-DESCRIPTION:Release date: 2027年01月01日\nhttps://store.steampowered.com
- /app/4362490
+DESCRIPTION:发售日期：2027年01月01日\nSteam：https://store.steampo
+ wered.com/app/4362490\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4362490/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>99 NIGHTS IN THE APOCALYPSE</h3><img src="
+ https://media.st.dl.eccdnx.com/steam/apps/4362490/capsule_616x353.jpg" wi
+ dth="320" /><p><b>发售日期：</b>2027年01月01日</p><p><a href="htt
+ ps://store.steampowered.com/app/4362490">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4362490/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4362490
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3660710@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Armatus
-DESCRIPTION:Release date: 2027年01月08日\nhttps://store.steampowered.com
- /app/3660710
+DESCRIPTION:发售日期：2027年01月08日\nSteam：https://store.steampo
+ wered.com/app/3660710\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3660710/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Armatus</h3><img src="https://media.st.dl.
+ eccdnx.com/steam/apps/3660710/capsule_616x353.jpg" width="320" /><p><b>
+ 发售日期：</b>2027年01月08日</p><p><a href="https://store.steampo
+ wered.com/app/3660710">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3660710/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3660710
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-1846700@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:巫奇魔法学院 Witchbrook
-DESCRIPTION:Release date: 2027年01月28日\nhttps://store.steampowered.com
- /app/1846700
+DESCRIPTION:发售日期：2027年01月28日\nSteam：https://store.steampo
+ wered.com/app/1846700\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /1846700/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>巫奇魔法学院 Witchbrook</h3><img src
+ ="https://media.st.dl.eccdnx.com/steam/apps/1846700/capsule_616x353.jpg" 
+ width="320" /><p><b>发售日期：</b>2027年01月28日</p><p><a href="h
+ ttps://store.steampowered.com/app/1846700">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/1846700/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/1846700
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2769570@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:神鬼寓言
-DESCRIPTION:Release date: 2027年02月24日\nhttps://store.steampowered.com
- /app/2769570
+DESCRIPTION:发售日期：2027年02月24日\nSteam：https://store.steampo
+ wered.com/app/2769570\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2769570/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>神鬼寓言</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/2769570/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年02月24日</p><p><a href="https://store.stea
+ mpowered.com/app/2769570">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2769570/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/2769570
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3061930@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:CLUTCH 离合：红线
-DESCRIPTION:Release date: 2027年03月09日\nhttps://store.steampowered.com
- /app/3061930
+DESCRIPTION:发售日期：2027年03月09日\nSteam：https://store.steampo
+ wered.com/app/3061930\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3061930/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>CLUTCH 离合：红线</h3><img src="https
+ ://media.st.dl.eccdnx.com/steam/apps/3061930/capsule_616x353.jpg" width="
+ 320" /><p><b>发售日期：</b>2027年03月09日</p><p><a href="https://
+ store.steampowered.com/app/3061930">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3061930/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3061930
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2917940@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270313
 SUMMARY:祝你好潜
-DESCRIPTION:Release date: 2027年03月12日\nhttps://store.steampowered.com
- /app/2917940
+DESCRIPTION:发售日期：2027年03月12日\nSteam：https://store.steampo
+ wered.com/app/2917940\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2917940/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>祝你好潜</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/2917940/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年03月12日</p><p><a href="https://store.stea
+ mpowered.com/app/2917940">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2917940/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/2917940
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4354570@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:最终幻想VII 启示录
-DESCRIPTION:Release date: 2027年04月08日\nhttps://store.steampowered.com
- /app/4354570
+DESCRIPTION:发售日期：2027年04月08日\nSteam：https://store.steampo
+ wered.com/app/4354570\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4354570/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>最终幻想VII 启示录</h3><img src="ht
+ tps://media.st.dl.eccdnx.com/steam/apps/4354570/capsule_616x353.jpg" widt
+ h="320" /><p><b>发售日期：</b>2027年04月08日</p><p><a href="https
+ ://store.steampowered.com/app/4354570">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4354570/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4354570
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-4767480@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:Lords of the Fallen II 堕落之主2
-DESCRIPTION:Release date: 2027年04月30日\nhttps://store.steampowered.com
- /app/4767480
+DESCRIPTION:发售日期：2027年04月30日\nSteam：https://store.steampo
+ wered.com/app/4767480\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4767480/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Lords of the Fallen II 堕落之主2</h3><
+ img src="https://media.st.dl.eccdnx.com/steam/apps/4767480/capsule_616x35
+ 3.jpg" width="320" /><p><b>发售日期：</b>2027年04月30日</p><p><a 
+ href="https://store.steampowered.com/app/4767480">Steam 商店页面</a><
+ /p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4767480/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/4767480
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3710600@heybox-release-ics
-DTSTAMP:20261224T010019Z
+DTSTAMP:20261224T014715Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Warhammer 40\,000: 黑暗异端
-DESCRIPTION:Release date: 2027年01月28日\nhttps://store.steampowered.com
- /app/3710600
+DESCRIPTION:发售日期：2027年01月28日\nSteam：https://store.steampo
+ wered.com/app/3710600\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3710600/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Warhammer 40\,000: 黑暗异端</h3><img s
+ rc="https://media.st.dl.eccdnx.com/steam/apps/3710600/capsule_616x353.jpg
+ " width="320" /><p><b>发售日期：</b>2027年01月28日</p><p><a href=
+ "https://store.steampowered.com/app/3710600">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3710600/capsule_6
+ 16x353.jpg
 URL:https://store.steampowered.com/app/3710600
 TRANSP:TRANSPARENT
 END:VEVENT

@@ -194,24 +194,48 @@ def event_uid(game):
     return f"heybox-{key}@heybox-release-ics"
 
 
-def build_event(game):
+def html_escape(value):
+    return (
+        value.replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def build_event(game, dtstamp=None):
     released = parse_release_date(game.get("release_date"))
     if not released:
         return None
+    name = game.get("name") or "Untitled"
     appid = game.get("steam_appid") or game.get("appid")
     url = f"https://store.steampowered.com/app/{appid}" if appid else ""
-    description = f"Release date: {game.get('release_date')}"
+    image = game.get("head_image_616_353") or game.get("image") or game.get("appicon") or ""
+    description_lines = [f"发售日期：{game.get('release_date')}"]
     if url:
-        description += f"\n{url}"
+        description_lines.append(f"Steam：{url}")
+    if image:
+        description_lines.append(f"图片：{image}")
+    description = "\n".join(description_lines)
+    html = [f"<h3>{html_escape(name)}</h3>"]
+    if image:
+        html.append(f'<img src="{html_escape(image)}" width="320" />')
+    html.append(f"<p><b>发售日期：</b>{html_escape(game.get('release_date') or '')}</p>")
+    if url:
+        html.append(f'<p><a href="{html_escape(url)}">Steam 商店页面</a></p>')
+    stamp = dtstamp or datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     lines = [
         "BEGIN:VEVENT",
         f"UID:{event_uid(game)}",
-        f"DTSTAMP:{datetime.now(timezone.utc):%Y%m%dT%H%M%SZ}",
+        f"DTSTAMP:{stamp}",
         f"DTSTART;VALUE=DATE:{released:%Y%m%d}",
         f"DTEND;VALUE=DATE:{released + timedelta(days=1):%Y%m%d}",
-        f"SUMMARY:{escape_ics(game.get('name') or 'Untitled')}",
+        f"SUMMARY:{escape_ics(name)}",
         f"DESCRIPTION:{escape_ics(description)}",
+        f"X-ALT-DESC;FMTTYPE=text/html:{escape_ics(''.join(html))}",
     ]
+    if image:
+        lines.append(f"IMAGE;VALUE=URI:{image}")
     if url:
         lines.append(f"URL:{url}")
     lines.extend(["TRANSP:TRANSPARENT", "END:VEVENT"])
@@ -244,34 +268,57 @@ def load_existing(path):
     return EVENT_RE.findall(text)
 
 
+def fold_block(block):
+    lines = []
+    for line in block.replace("\r\n", "\n").split("\n"):
+        lines.append(fold_line(line).replace("\r\n", "\n"))
+    return "\n".join(lines)
+
+
+def extract_dtstamp(block):
+    match = re.search(r"^DTSTAMP:(.+)$", block, re.M)
+    return match.group(1) if match else None
+
+
 def update_calendar(path, games):
-    blocks = load_existing(path)
-    known = set()
-    for block in blocks:
+    entries = []
+    uid_index = {}
+    for block in load_existing(path):
         uid_match = UID_RE.search(block)
-        if uid_match:
-            known.add(uid_match.group(1))
+        uid = uid_match.group(1) if uid_match else None
+        entries.append([uid, block])
+        if uid and uid not in uid_index:
+            uid_index[uid] = len(entries) - 1
     added = 0
+    updated = 0
     for game in games:
-        block = build_event(game)
-        if not block:
-            continue
         uid = event_uid(game)
-        if uid in known:
-            continue
-        known.add(uid)
-        blocks.append(block)
-        added += 1
+        if uid in uid_index:
+            index = uid_index[uid]
+            old = entries[index][1]
+            old_stamp = extract_dtstamp(old)
+            block = build_event(game, old_stamp)
+            if block and fold_block(old) != fold_block(block):
+                entries[index][1] = fold_block(build_event(game))
+                updated += 1
+        else:
+            block = build_event(game)
+            if not block:
+                continue
+            uid_index[uid] = len(entries)
+            entries.append([uid, fold_block(block)])
+            added += 1
+    blocks = [block for _, block in entries]
     content = render_calendar(blocks)
     if not path.exists() or path.read_text(encoding="utf-8") != content:
         path.write_text(content, encoding="utf-8", newline="")
-    return added, len(blocks)
+    return added, updated, len(blocks)
 
 
 def main():
     games = fetch_all_games()
-    added, total = update_calendar(ICS_PATH, games)
-    print(f"fetched {len(games)} games, added {added} events, total {total} events")
+    added, updated, total = update_calendar(ICS_PATH, games)
+    print(f"fetched {len(games)} games, added {added}, updated {updated}, total {total} events")
 
 
 if __name__ == "__main__":

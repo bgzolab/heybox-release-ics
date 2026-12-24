@@ -9,8 +9,9 @@ https://raw.githubusercontent.com/bgzo/heybox-release-ics/main/releases.ics
 ```
 
 - Only games with a full calendar date (year, month, day) are added; year-only, quarter-only, and TBA entries are skipped.
+- Events contain a game cover image, Steam link, plain-text description, and HTML `X-ALT-DESC` for richer client rendering.
 - Updates run daily via GitHub Actions.
-- `releases.ics` is updated incrementally: existing events are never removed or overwritten, so history is preserved.
+- `releases.ics` is updated incrementally: historical events are never removed, so history is preserved.
 
 Run locally:
 
