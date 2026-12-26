@@ -551,4 +551,22 @@ IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4965150/capsule_6
 URL:https://store.steampowered.com/app/4965150
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5604610@heybox-release-ics
+DTSTAMP:20261226T045000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:ALL PASSENGERS BUCKLE UP
+DESCRIPTION:发售日期：2027年01月12日\nSteam：https://store.steampo
+ wered.com/app/5604610\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5604610/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>ALL PASSENGERS BUCKLE UP</h3><img src="htt
+ ps://media.st.dl.eccdnx.com/steam/apps/5604610/capsule_616x353.jpg" width
+ ="320" /><p><b>发售日期：</b>2027年01月12日</p><p><a href="https:
+ //store.steampowered.com/app/5604610">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5604610/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5604610
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
