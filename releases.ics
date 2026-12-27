@@ -569,4 +569,40 @@ IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5604610/capsule_6
 URL:https://store.steampowered.com/app/5604610
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5588000@heybox-release-ics
+DTSTAMP:20261227T043758Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:挂机王座
+DESCRIPTION:发售日期：2026年12月31日\nSteam：https://store.steampo
+ wered.com/app/5588000\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5588000/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>挂机王座</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/5588000/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2026年12月31日</p><p><a href="https://store.stea
+ mpowered.com/app/5588000">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5588000/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5588000
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-2295170@heybox-release-ics
+DTSTAMP:20261227T043758Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:余烬之镇 Emberville
+DESCRIPTION:发售日期：2027年01月08日\nSteam：https://store.steampo
+ wered.com/app/2295170\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2295170/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>余烬之镇 Emberville</h3><img src="http
+ s://media.st.dl.eccdnx.com/steam/apps/2295170/capsule_616x353.jpg" width=
+ "320" /><p><b>发售日期：</b>2027年01月08日</p><p><a href="https:/
+ /store.steampowered.com/app/2295170">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2295170/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/2295170
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
