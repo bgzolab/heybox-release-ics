@@ -605,4 +605,40 @@ IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2295170/capsule_6
 URL:https://store.steampowered.com/app/2295170
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4902130@heybox-release-ics
+DTSTAMP:20261228T045951Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:崇祯模拟器
+DESCRIPTION:发售日期：2027年01月01日\nSteam：https://store.steampo
+ wered.com/app/4902130\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4902130/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>崇祯模拟器</h3><img src="https://medi
+ a.st.dl.eccdnx.com/steam/apps/4902130/capsule_616x353.jpg" width="320" />
+ <p><b>发售日期：</b>2027年01月01日</p><p><a href="https://store.s
+ teampowered.com/app/4902130">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4902130/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4902130
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3470500@heybox-release-ics
+DTSTAMP:20261228T045951Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:余烬之刃
+DESCRIPTION:发售日期：2027年01月08日\nSteam：https://store.steampo
+ wered.com/app/3470500\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3470500/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>余烬之刃</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/3470500/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月08日</p><p><a href="https://store.stea
+ mpowered.com/app/3470500">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3470500/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3470500
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
