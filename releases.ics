@@ -190,17 +190,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2590240@heybox-release-ics
-DTSTAMP:20261224T014715Z
+DTSTAMP:20261230T051237Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:地铁2039 
-DESCRIPTION:发售日期：2027年02月05日\nSteam：https://store.steampo
- wered.com/app/2590240\n图片：https://media.st.dl.eccdnx.com/steam/apps
- /2590240/capsule_616x353.jpg
+DESCRIPTION:发售日期：2027年2月5日\nSteam：https://store.steampowe
+ red.com/app/2590240\n图片：https://media.st.dl.eccdnx.com/steam/apps/2
+ 590240/capsule_616x353.jpg
 X-ALT-DESC;FMTTYPE=text/html:<h3>地铁2039 </h3><img src="https://media.s
  t.dl.eccdnx.com/steam/apps/2590240/capsule_616x353.jpg" width="320" /><p>
- <b>发售日期：</b>2027年02月05日</p><p><a href="https://store.stea
- mpowered.com/app/2590240">Steam 商店页面</a></p>
+ <b>发售日期：</b>2027年2月5日</p><p><a href="https://store.steamp
+ owered.com/app/2590240">Steam 商店页面</a></p>
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2590240/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/2590240
@@ -208,18 +208,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-3558670@heybox-release-ics
-DTSTAMP:20261224T014715Z
+DTSTAMP:20261230T051237Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:古墓丽影：亚特兰蒂斯遗迹
-DESCRIPTION:发售日期：2027年02月13日\nSteam：https://store.steampo
- wered.com/app/3558670\n图片：https://media.st.dl.eccdnx.com/steam/apps
- /3558670/capsule_616x353.jpg
+DESCRIPTION:发售日期：2027年2月13日\nSteam：https://store.steampow
+ ered.com/app/3558670\n图片：https://media.st.dl.eccdnx.com/steam/apps/
+ 3558670/capsule_616x353.jpg
 X-ALT-DESC;FMTTYPE=text/html:<h3>古墓丽影：亚特兰蒂斯遗迹</h3><
  img src="https://media.st.dl.eccdnx.com/steam/apps/3558670/capsule_616x35
- 3.jpg" width="320" /><p><b>发售日期：</b>2027年02月13日</p><p><a 
- href="https://store.steampowered.com/app/3558670">Steam 商店页面</a><
- /p>
+ 3.jpg" width="320" /><p><b>发售日期：</b>2027年2月13日</p><p><a h
+ ref="https://store.steampowered.com/app/3558670">Steam 商店页面</a></
+ p>
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3558670/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/3558670
@@ -639,6 +639,169 @@ X-ALT-DESC;FMTTYPE=text/html:<h3>余烬之刃</h3><img src="https://media.s
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3470500/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/3470500
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5402540@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:UNFIT
+DESCRIPTION:发售日期：2027年01月01日\nSteam：https://store.steampo
+ wered.com/app/5402540\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5402540/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>UNFIT</h3><img src="https://media.st.dl.ec
+ cdnx.com/steam/apps/5402540/capsule_616x353.jpg" width="320" /><p><b>发
+ 售日期：</b>2027年01月01日</p><p><a href="https://store.steampower
+ ed.com/app/5402540">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5402540/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5402540
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3725830@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:橘香仲夏
+DESCRIPTION:发售日期：2027年01月05日\nSteam：https://store.steampo
+ wered.com/app/3725830\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3725830/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>橘香仲夏</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/3725830/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月05日</p><p><a href="https://store.stea
+ mpowered.com/app/3725830">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3725830/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3725830
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5693470@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:纸人叁：明河城
+DESCRIPTION:发售日期：2027年01月05日\nSteam：https://store.steampo
+ wered.com/app/5693470\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5693470/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>纸人叁：明河城</h3><img src="https:
+ //media.st.dl.eccdnx.com/steam/apps/5693470/capsule_616x353.jpg" width="3
+ 20" /><p><b>发售日期：</b>2027年01月05日</p><p><a href="https://s
+ tore.steampowered.com/app/5693470">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5693470/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5693470
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4225250@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:军火黑市 DarkBazaar
+DESCRIPTION:发售日期：2027年01月06日\nSteam：https://store.steampo
+ wered.com/app/4225250\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4225250/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>军火黑市 DarkBazaar</h3><img src="http
+ s://media.st.dl.eccdnx.com/steam/apps/4225250/capsule_616x353.jpg" width=
+ "320" /><p><b>发售日期：</b>2027年01月06日</p><p><a href="https:/
+ /store.steampowered.com/app/4225250">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4225250/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4225250
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4555310@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:菲涅斯特拉：我的专注，她的未来
+DESCRIPTION:发售日期：2027年01月07日\nSteam：https://store.steampo
+ wered.com/app/4555310\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4555310/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>菲涅斯特拉：我的专注，她的未
+ 来</h3><img src="https://media.st.dl.eccdnx.com/steam/apps/4555310/capsu
+ le_616x353.jpg" width="320" /><p><b>发售日期：</b>2027年01月07日<
+ /p><p><a href="https://store.steampowered.com/app/4555310">Steam 商店
+ 页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4555310/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4555310
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3517740@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:雪原列车
+DESCRIPTION:发售日期：2027年01月21日\nSteam：https://store.steampo
+ wered.com/app/3517740\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3517740/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>雪原列车</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/3517740/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月21日</p><p><a href="https://store.stea
+ mpowered.com/app/3517740">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3517740/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3517740
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3374060@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:巨神的遗址
+DESCRIPTION:发售日期：2027年01月05日\nSteam：https://store.steampo
+ wered.com/app/3374060\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3374060/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>巨神的遗址</h3><img src="https://medi
+ a.st.dl.eccdnx.com/steam/apps/3374060/capsule_616x353.jpg" width="320" />
+ <p><b>发售日期：</b>2027年01月05日</p><p><a href="https://store.s
+ teampowered.com/app/3374060">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3374060/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3374060
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5419580@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:辉烬：南星
+DESCRIPTION:发售日期：2027年01月06日\nSteam：https://store.steampo
+ wered.com/app/5419580\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5419580/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>辉烬：南星</h3><img src="https://medi
+ a.st.dl.eccdnx.com/steam/apps/5419580/capsule_616x353.jpg" width="320" />
+ <p><b>发售日期：</b>2027年01月06日</p><p><a href="https://store.s
+ teampowered.com/app/5419580">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5419580/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5419580
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4421670@heybox-release-ics
+DTSTAMP:20261230T051237Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:The Kingsward
+DESCRIPTION:发售日期：2027年01月08日\nSteam：https://store.steampo
+ wered.com/app/4421670\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4421670/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>The Kingsward</h3><img src="https://media.
+ st.dl.eccdnx.com/steam/apps/4421670/capsule_616x353.jpg" width="320" /><p
+ ><b>发售日期：</b>2027年01月08日</p><p><a href="https://store.ste
+ ampowered.com/app/4421670">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4421670/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4421670
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
