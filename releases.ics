@@ -407,17 +407,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-2769570@heybox-release-ics
-DTSTAMP:20261224T014715Z
+DTSTAMP:20261231T051535Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:神鬼寓言
-DESCRIPTION:发售日期：2027年02月24日\nSteam：https://store.steampo
- wered.com/app/2769570\n图片：https://media.st.dl.eccdnx.com/steam/apps
- /2769570/capsule_616x353.jpg
+DESCRIPTION:发售日期：2027年2月24日\nSteam：https://store.steampow
+ ered.com/app/2769570\n图片：https://media.st.dl.eccdnx.com/steam/apps/
+ 2769570/capsule_616x353.jpg
 X-ALT-DESC;FMTTYPE=text/html:<h3>神鬼寓言</h3><img src="https://media.s
  t.dl.eccdnx.com/steam/apps/2769570/capsule_616x353.jpg" width="320" /><p>
- <b>发售日期：</b>2027年02月24日</p><p><a href="https://store.stea
- mpowered.com/app/2769570">Steam 商店页面</a></p>
+ <b>发售日期：</b>2027年2月24日</p><p><a href="https://store.steam
+ powered.com/app/2769570">Steam 商店页面</a></p>
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2769570/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/2769570
@@ -802,6 +802,60 @@ X-ALT-DESC;FMTTYPE=text/html:<h3>The Kingsward</h3><img src="https://media.
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4421670/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/4421670
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5586390@heybox-release-ics
+DTSTAMP:20261231T051535Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Can We Cook?
+DESCRIPTION:发售日期：2027年01月07日\nSteam：https://store.steampo
+ wered.com/app/5586390\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5586390/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Can We Cook?</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/5586390/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月07日</p><p><a href="https://store.stea
+ mpowered.com/app/5586390">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5586390/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5586390
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5613190@heybox-release-ics
+DTSTAMP:20261231T051535Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:谎画连篇
+DESCRIPTION:发售日期：2027年01月15日\nSteam：https://store.steampo
+ wered.com/app/5613190\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5613190/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>谎画连篇</h3><img src="https://media.s
+ t.dl.eccdnx.com/steam/apps/5613190/capsule_616x353.jpg" width="320" /><p>
+ <b>发售日期：</b>2027年01月15日</p><p><a href="https://store.stea
+ mpowered.com/app/5613190">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5613190/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5613190
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3126170@heybox-release-ics
+DTSTAMP:20261231T051535Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:囚生症
+DESCRIPTION:发售日期：2027年01月08日\nSteam：https://store.steampo
+ wered.com/app/3126170\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3126170/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>囚生症</h3><img src="https://media.st.d
+ l.eccdnx.com/steam/apps/3126170/capsule_616x353.jpg" width="320" /><p><b>
+ 发售日期：</b>2027年01月08日</p><p><a href="https://store.steampo
+ wered.com/app/3126170">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3126170/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3126170
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
