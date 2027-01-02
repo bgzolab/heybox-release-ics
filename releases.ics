@@ -860,16 +860,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:heybox-5818620@heybox-release-ics
-DTSTAMP:20270101T053905Z
-DTSTART;VALUE=DATE:20270303
-DTEND;VALUE=DATE:20270304
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
 SUMMARY:Peel the Earth
-DESCRIPTION:发售日期：2027年03月03日\nSteam：https://store.steampo
+DESCRIPTION:发售日期：2027年01月26日\nSteam：https://store.steampo
  wered.com/app/5818620\n图片：https://media.st.dl.eccdnx.com/steam/apps
  /5818620/capsule_616x353.jpg
 X-ALT-DESC;FMTTYPE=text/html:<h3>Peel the Earth</h3><img src="https://media
  .st.dl.eccdnx.com/steam/apps/5818620/capsule_616x353.jpg" width="320" /><
- p><b>发售日期：</b>2027年03月03日</p><p><a href="https://store.st
+ p><b>发售日期：</b>2027年01月26日</p><p><a href="https://store.st
  eampowered.com/app/5818620">Steam 商店页面</a></p>
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5818620/capsule_6
  16x353.jpg
@@ -2247,6 +2247,151 @@ X-ALT-DESC;FMTTYPE=text/html:<h3>埋谷季</h3><img src="https://media.st.d
 IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3255110/capsule_6
  16x353.jpg
 URL:https://store.steampowered.com/app/3255110
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-1779610@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Farm Renovator
+DESCRIPTION:发售日期：2027年01月12日\nSteam：https://store.steampo
+ wered.com/app/1779610\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /1779610/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Farm Renovator</h3><img src="https://media
+ .st.dl.eccdnx.com/steam/apps/1779610/capsule_616x353.jpg" width="320" /><
+ p><b>发售日期：</b>2027年01月12日</p><p><a href="https://store.st
+ eampowered.com/app/1779610">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/1779610/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/1779610
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-3438920@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:虚空潜者：逃出深渊
+DESCRIPTION:发售日期：2027年01月20日\nSteam：https://store.steampo
+ wered.com/app/3438920\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /3438920/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>虚空潜者：逃出深渊</h3><img src="
+ https://media.st.dl.eccdnx.com/steam/apps/3438920/capsule_616x353.jpg" wi
+ dth="320" /><p><b>发售日期：</b>2027年01月20日</p><p><a href="htt
+ ps://store.steampowered.com/app/3438920">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/3438920/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/3438920
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-2988120@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Never Be Alone
+DESCRIPTION:发售日期：2027年01月21日\nSteam：https://store.steampo
+ wered.com/app/2988120\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2988120/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Never Be Alone</h3><img src="https://media
+ .st.dl.eccdnx.com/steam/apps/2988120/capsule_616x353.jpg" width="320" /><
+ p><b>发售日期：</b>2027年01月21日</p><p><a href="https://store.st
+ eampowered.com/app/2988120">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2988120/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/2988120
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4272810@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:职业足球裁判
+DESCRIPTION:发售日期：2027年01月22日\nSteam：https://store.steampo
+ wered.com/app/4272810\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4272810/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>职业足球裁判</h3><img src="https://m
+ edia.st.dl.eccdnx.com/steam/apps/4272810/capsule_616x353.jpg" width="320"
+  /><p><b>发售日期：</b>2027年01月22日</p><p><a href="https://stor
+ e.steampowered.com/app/4272810">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4272810/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4272810
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4402330@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:第九龙：卧底风暴
+DESCRIPTION:发售日期：2027年01月29日\nSteam：https://store.steampo
+ wered.com/app/4402330\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /4402330/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>第九龙：卧底风暴</h3><img src="htt
+ ps://media.st.dl.eccdnx.com/steam/apps/4402330/capsule_616x353.jpg" width
+ ="320" /><p><b>发售日期：</b>2027年01月29日</p><p><a href="https:
+ //store.steampowered.com/app/4402330">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4402330/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4402330
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-5036280@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Tandem Together
+DESCRIPTION:发售日期：2027年02月02日\nSteam：https://store.steampo
+ wered.com/app/5036280\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /5036280/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>Tandem Together</h3><img src="https://medi
+ a.st.dl.eccdnx.com/steam/apps/5036280/capsule_616x353.jpg" width="320" />
+ <p><b>发售日期：</b>2027年02月02日</p><p><a href="https://store.s
+ teampowered.com/app/5036280">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/5036280/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/5036280
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-2659410@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:艾尔塔：逆神
+DESCRIPTION:发售日期：2027年02月03日\nSteam：https://store.steampo
+ wered.com/app/2659410\n图片：https://media.st.dl.eccdnx.com/steam/apps
+ /2659410/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>艾尔塔：逆神</h3><img src="https://m
+ edia.st.dl.eccdnx.com/steam/apps/2659410/capsule_616x353.jpg" width="320"
+  /><p><b>发售日期：</b>2027年02月03日</p><p><a href="https://stor
+ e.steampowered.com/app/2659410">Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/2659410/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/2659410
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:heybox-4691270@heybox-release-ics
+DTSTAMP:20270102T050212Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:英雄连：决定版 Company of Heroes - Definitive Edition
+DESCRIPTION:发售日期：2027年2月12日\nSteam：https://store.steampow
+ ered.com/app/4691270\n图片：https://media.st.dl.eccdnx.com/steam/apps/
+ 4691270/capsule_616x353.jpg
+X-ALT-DESC;FMTTYPE=text/html:<h3>英雄连：决定版 Company of Heroes - 
+ Definitive Edition</h3><img src="https://media.st.dl.eccdnx.com/steam/app
+ s/4691270/capsule_616x353.jpg" width="320" /><p><b>发售日期：</b>202
+ 7年2月12日</p><p><a href="https://store.steampowered.com/app/4691270">
+ Steam 商店页面</a></p>
+IMAGE;VALUE=URI:https://media.st.dl.eccdnx.com/steam/apps/4691270/capsule_6
+ 16x353.jpg
+URL:https://store.steampowered.com/app/4691270
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
